@@ -14,6 +14,6 @@ const c=document.getElementById('c'),m=document.getElementById('m');const bad=e=
 const gb=document.getElementById('g');if(!document.documentElement.requestFullscreen||!(screen.orientation&&screen.orientation.lock))gb.style.display='none';
 gb.onclick=async()=>{try{await document.documentElement.requestFullscreen();await screen.orientation.lock('landscape')}catch(e){gb.style.display='none'}};
 addEventListener('contextmenu',e=>e.preventDefault());
-createUnityInstance(c,{dataUrl:"Build/Build_web.data.unityweb",frameworkUrl:"Build/Build_web.framework.js.unityweb",codeUrl:"Build/Build_web.wasm.unityweb",companyName:"Get Art",productName:"LanternForest",productVersion:"0.5",devicePixelRatio:Math.min(devicePixelRatio||1,1.5),showBanner:(t,k)=>{if(k==='error')bad(t)}},
+createUnityInstance(c,{dataUrl:"Build/Build_web.data.unityweb",frameworkUrl:"Build/Build_web.framework.js.unityweb",codeUrl:"Build/Build_web.wasm.unityweb",companyName:"Get Art",productName:"LanternForest",productVersion:"0.7",devicePixelRatio:Math.min(devicePixelRatio||1,1.5),showBanner:(t,k)=>{if(k==='error')bad(t)}},
 v=>document.getElementById('p').style.width=v*100+'%').then(u=>{window.unity=u;document.getElementById('l').style.display='none';c.focus()}).catch(bad);
 </script></body></html>

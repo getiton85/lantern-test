@@ -7,6 +7,6 @@
 <script src="Build/Build_web.loader.js"></script><script>
 const c=document.getElementById('c'),m=document.getElementById('m');const bad=e=>{document.getElementById('l').style.display='flex';m.textContent='이 기기에서는 열리지 않았어요 '+e};
 addEventListener('contextmenu',e=>e.preventDefault());
-createUnityInstance(c,{dataUrl:"Build/Build_web.data.unityweb",frameworkUrl:"Build/Build_web.framework.js.unityweb",codeUrl:"Build/Build_web.wasm.unityweb",companyName:"Get Art",productName:"LanternForest",productVersion:"1.1",devicePixelRatio:Math.min(devicePixelRatio||1,1.5),showBanner:(t,k)=>{if(k==='error')bad(t)}},
+createUnityInstance(c,{dataUrl:"Build/Build_web.data.unityweb",frameworkUrl:"Build/Build_web.framework.js.unityweb",codeUrl:"Build/Build_web.wasm.unityweb",companyName:"Get Art",productName:"LanternForest",productVersion:"1.2",devicePixelRatio:Math.min(devicePixelRatio||1,1.5),showBanner:(t,k)=>{if(k==='error')bad(t)}},
 v=>document.getElementById('p').style.width=v*100+'%').then(u=>{window.unity=u;document.getElementById('l').style.display='none';c.focus()}).catch(bad);
 </script></body></html>
